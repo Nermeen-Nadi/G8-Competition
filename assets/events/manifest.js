@@ -1,0 +1,61 @@
+window.PHOTOS={
+ "cairo-trip": [
+  "cairo-trip-01.jpg",
+  "cairo-trip-02.jpg",
+  "cairo-trip-03.jpg",
+  "cairo-trip-04.jpg",
+  "cairo-trip-05.jpg",
+  "cairo-trip-06.jpg",
+  "cairo-trip-07.jpg",
+  "cairo-trip-08.jpg",
+  "cairo-trip-09.jpg",
+  "cairo-trip-10.jpg"
+ ],
+ "celebrating-excellence": [
+  "celebrating-excellence-01.jpg",
+  "celebrating-excellence-02.jpg",
+  "celebrating-excellence-03.jpg",
+  "celebrating-excellence-04.jpg",
+  "celebrating-excellence-05.jpg"
+ ],
+ "childrens-day": [
+  "childrens-day-01.jpg",
+  "childrens-day-02.jpg",
+  "childrens-day-03.jpg",
+  "childrens-day-04.jpg",
+  "childrens-day-05.jpg",
+  "childrens-day-06.jpg",
+  "childrens-day-07.jpg",
+  "childrens-day-08.jpg",
+  "childrens-day-09.jpg",
+  "childrens-day-10.jpg",
+  "childrens-day-11.jpg",
+  "childrens-day-12.jpg",
+  "childrens-day-13.jpg",
+  "childrens-day-14.jpg",
+  "childrens-day-15.jpg",
+  "childrens-day-16.jpg",
+  "childrens-day-17.jpg",
+  "childrens-day-18.jpg"
+ ],
+ "recycling-day": [
+  "recycling-day-01.jpg",
+  "recycling-day-02.jpg",
+  "recycling-day-03.jpg",
+  "recycling-day-04.jpg",
+  "recycling-day-05.jpg",
+  "recycling-day-06.jpg",
+  "recycling-day-07.jpg"
+ ],
+ "sports-camp": [
+  "sports-camp-01.jpg",
+  "sports-camp-02.jpg",
+  "sports-camp-03.jpg",
+  "sports-camp-04.jpg",
+  "sports-camp-05.jpg",
+  "sports-camp-06.jpg",
+  "sports-camp-07.jpg",
+  "sports-camp-08.jpg",
+  "sports-camp-09.jpg"
+ ]
+};
